@@ -42,7 +42,7 @@ Active on HackerOne, Intigriti and Bugcrowd. I work terminal-first: Burp Suite f
 
 ## 🎮 TryHackMe
 
-Top 3% · Wizard rank · SOC Level 1 path completed
+Top 2% · Guru Rank · SOC Analyst Completed
 
 ## 🚀 Where I'm headed
 
@@ -52,7 +52,7 @@ Top 3% · Wizard rank · SOC Level 1 path completed
 
 ## 📫 Contact
 
-Open to connecting with people in blue team, red team and bug bounty. Reach me on [LinkedIn](https://www.linkedin.com/in/icarolw).
+Open to connecting with people in blue team, red team and bug bounty. Reach me!
 
 ---
 
