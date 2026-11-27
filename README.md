@@ -5,7 +5,7 @@ Hi there, I'm **jane juliet**! I like to break stuff and understand how they wor
 Feel free to send me a message :)
 
 
-**May curiosity be with you**
+**May curiosity be with you ✨**
 <br>
 <br>
 ## Certifications
