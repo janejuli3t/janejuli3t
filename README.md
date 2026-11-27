@@ -7,10 +7,12 @@ Feel free to send me a message :)
 
 **May curiosity be with you**
 
+## Certifications
 <div align="center">
   <img src="https://github.com/janejuli3t/janejuli3t/blob/main/security+.png" alt="CompTIA Security + badge" width="150">
 </div>
 
+## Other Platforms
 <br>
 <div align="center">
   <a href="https://profile.hackthebox.com/profile/019dc820-95cf-73ba-a0c0-ee968522741a" target="_blank"><img src="https://www.hackthebox.com/badge/image/3377298" alt="Hack The Box profile" height="100"> </a>
