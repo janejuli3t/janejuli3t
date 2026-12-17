@@ -10,7 +10,8 @@ Feel free to send me a message :)
 <br>
 ## CERTIFICATIONS
 <div align="center">
-  <img src="https://github.com/janejuli3t/janejuli3t/blob/main/security+.png" alt="CompTIA Security + badge" width="150">
+  <img src=" https://github.com/janejuli3t/janejuli3t/blob/main/eJPT_Badge.png" alt="eJPT Pentest Badge" width="150">
+  <img src="https://github.com/janejuli3t/janejuli3t/blob/main/security+.png" alt="CompTIA Security + Badge" width="150">
 </div>
 
 ## OTHER PLATFORMS
